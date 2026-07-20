@@ -1,0 +1,8 @@
+To set the photo of Director Vishal Keshav Gupta:
+
+1. Rename your original photo to "director.jpg"
+2. Place it in this "public" folder (so it replaces this message or lives right here as "public/director.jpg")
+3. When you run "npm run dev" or view the app, it will automatically load your exact photo!
+
+If no photo is found here, the app will gracefully fall back to a high-quality professional corporate headshot.
+C:\Users\Lenovo\Downloads\remix_-nirmal-infocom\public\director.jpg

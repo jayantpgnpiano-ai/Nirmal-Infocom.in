@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Nirmal Infocom",
+  "description": "Enterprise IT Systems Integrator - High-performance compute, secure networking, AI surveillance, and enterprise power solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

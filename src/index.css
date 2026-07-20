@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom Corporate Slate/Blue Palette and Accents */
+  --color-brand-darkblue: #020817;
+  --color-brand-blue: #0b1e36;
+  --color-brand-navy: #1e293b;
+  --color-brand-slate: #64748b;
+  --color-brand-lightslate: #94a3b8;
+  --color-brand-electric: #00f0ff; /* high contrast bright electric blue */
+  --color-brand-orange: #ff5c00;   /* high contrast bright orange */
+}
+
+/* Custom scrollbar and marquee animations in index.css */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #020817;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00f0ff30;
+}
+
+/* Keyframes for sliding marquee */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+/* Custom glow effects */
+.glow-electric {
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.5), 0 0 20px rgba(0, 240, 255, 0.2);
+}
+
+.glow-orange {
+  text-shadow: 0 0 10px rgba(255, 92, 0, 0.5), 0 0 20px rgba(255, 92, 0, 0.2);
+}
+
+.box-glow-electric {
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.15);
+}
+
+.box-glow-orange {
+  box-shadow: 0 0 15px rgba(255, 92, 0, 0.15);
+}
+
+/* Fade in class utility if needed */
+.grid-lines {
+  background-size: 40px 40px;
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
